@@ -4,10 +4,9 @@ import Card from './components/cards'
 const App = () => {
   return (
     <div className="cards-container">
-      <Card />
-      <Card />
-      <Card />
-      <Card />
+      <Card user = "Raj" age = {18}/>
+      <Card user = "Rohit" />
+      
     </div>
   )
 }
